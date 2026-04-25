@@ -1,0 +1,5 @@
+{
+  "name": "Comet Reader",
+  "description": "Una aplicación de lectura en voz alta con un puntero de cometa luminoso y efectos de voz personalizables.",
+  "requestFramePermissions": []
+}
